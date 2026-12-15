@@ -1,6 +1,6 @@
 ---
 # defaults file for buildkit
-buildkit_ver: 0.35.1
+buildkit_ver: 0.35.2
 buildkit_mirror: https://github.com/moby/buildkit/releases/download
 buildkit_arch_map:
   aarch64: arm64
@@ -1633,3 +1633,24 @@ buildkit_checksums:
     windows-amd64: sha256:5e9d59a218632a99c7f8590d49522a139e9ac57cea53a1f6eb92bd5e9c8eb199
     # https://github.com/moby/buildkit/releases/download/v0.35.1/buildkit-v0.35.1.windows-arm64.tar.gz
     windows-arm64: sha256:d03347f2b6933b6e8cb99c90bdae147daf355d0d20a5b590cd2e437a5008ce8f
+  '0.35.2':
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.darwin-amd64.tar.gz
+    darwin-amd64: sha256:2f2e01a38a889e0acc42c9127069f31110ff400e83fc88b30f3038e4c1a056c6
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.darwin-arm64.tar.gz
+    darwin-arm64: sha256:f1398fa6a70f4cce0b04c83458982b1cd63a1916f13d9834e4cdc34b16950149
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-amd64.tar.gz
+    linux-amd64: sha256:4c4f173e211d644cc02b04f6af5701d570888edcc28509e2b2835fa1cff49b67
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-arm-v7.tar.gz
+    linux-arm-v7: sha256:664d9868cc2538667e1cc673f11d255c9c7ca4fcfecfa5b5ac8edcf3cc888857
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-arm64.tar.gz
+    linux-arm64: sha256:57def7822b3159b49843bcce41adde80f5622d0f28352acd5779a082b6ab9eb1
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:7cbb75b829dee0712d8aec05bd77d6bd8bbf1e1aa797d62e2783eefe7c959d00
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-riscv64.tar.gz
+    linux-riscv64: sha256:20802f230543de0e6c810a516d30a093d03dec07ba725b2eee86a367ce010a19
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.linux-s390x.tar.gz
+    linux-s390x: sha256:1b1a43d80b35cac8b334e5d985d400ef03e77816110dc003bd2b595cebe65c03
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-amd64.tar.gz
+    windows-amd64: sha256:49116ac40b82c0c0b994f3381c3a363a0636be18dd0fe4434ed3baf1f6e694e0
+    # https://github.com/moby/buildkit/releases/download/v0.35.2/buildkit-v0.35.2.windows-arm64.tar.gz
+    windows-arm64: sha256:c3723c24188ed488fa7e8fecec44438e3eb8a5448ef67399db1901c0102ab370
